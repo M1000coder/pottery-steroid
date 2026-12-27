@@ -1,0 +1,186 @@
+[
+ {
+  "name": "Clay per piece",
+  "unit": "g",
+  "fields": [
+   {
+    "label": "Clay block (kg)",
+    "default": 10.0
+   },
+   {
+    "label": "Pieces",
+    "default": 25.0
+   }
+  ],
+  "expr": "a*1000/b"
+ },
+ {
+  "name": "Shrinkage final size",
+  "unit": "cm",
+  "fields": [
+   {
+    "label": "Wet size (cm)",
+    "default": 20.0
+   },
+   {
+    "label": "Shrinkage (%)",
+    "default": 12.0
+   }
+  ],
+  "expr": "a*(1-b/100)"
+ },
+ {
+  "name": "Glaze needed",
+  "unit": "ml",
+  "fields": [
+   {
+    "label": "Surface (cm2)",
+    "default": 600.0
+   },
+   {
+    "label": "Coverage (ml/cm2)",
+    "default": 0.08
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Kiln firing cost",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Kiln kW",
+    "default": 3.0
+   },
+   {
+    "label": "Hours",
+    "default": 9.0
+   },
+   {
+    "label": "Price per kWh (\u20ac)",
+    "default": 0.25
+   }
+  ],
+  "expr": "a*b*c"
+ },
+ {
+  "name": "Cost per piece",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Batch cost (\u20ac)",
+    "default": 85.0
+   },
+   {
+    "label": "Pieces",
+    "default": 25.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Price with margin",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Cost per piece (\u20ac)",
+    "default": 3.4
+   },
+   {
+    "label": "Margin (%)",
+    "default": 60.0
+   }
+  ],
+  "expr": "a/(1-b/100)"
+ },
+ {
+  "name": "Wheel time per piece",
+  "unit": "min",
+  "fields": [
+   {
+    "label": "Session minutes",
+    "default": 180.0
+   },
+   {
+    "label": "Pieces",
+    "default": 12.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Glaze batch scaling",
+  "unit": "g",
+  "fields": [
+   {
+    "label": "Recipe total (g)",
+    "default": 1000.0
+   },
+   {
+    "label": "Scale factor",
+    "default": 2.5
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Bisque load capacity",
+  "unit": "pieces",
+  "fields": [
+   {
+    "label": "Shelf area (cm2)",
+    "default": 2400.0
+   },
+   {
+    "label": "Piece footprint (cm2)",
+    "default": 120.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Drying days estimate",
+  "unit": "days",
+  "fields": [
+   {
+    "label": "Wall thickness (mm)",
+    "default": 8.0
+   },
+   {
+    "label": "Base days",
+    "default": 3.0
+   }
+  ],
+  "expr": "b+a*0.5"
+ },
+ {
+  "name": "Recycled clay recovered",
+  "unit": "kg",
+  "fields": [
+   {
+    "label": "Scraps (kg)",
+    "default": 6.0
+   },
+   {
+    "label": "Recovery (%)",
+    "default": 85.0
+   }
+  ],
+  "expr": "a*b/100"
+ },
+ {
+  "name": "Market stall break-even",
+  "unit": "pieces",
+  "fields": [
+   {
+    "label": "Stall fee (\u20ac)",
+    "default": 60.0
+   },
+   {
+    "label": "Profit per piece (\u20ac)",
+    "default": 12.0
+   }
+  ],
+  "expr": "a/b"
+ }
+]
